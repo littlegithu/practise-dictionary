@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Wordbank Dictionary · Living Record of English</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+  <header>
+    <div class="logo-brand">
+      <div class="wordbank"><i class="fas fa-book-open"></i> WORDBANK <span>DICTIONARY</span></div>
+      <div class="tagline">THE LIVING RECORD OF ENGLISH</div>
+    </div>
+    <nav class="main-nav">
+      <button id="homeBtn" class="nav-btn"><i class="fas fa-home"></i> Home</button>
+      <button id="savedBtn" class="nav-btn"><i class="fas fa-bookmark"></i> Saved</button>
+      <button id="signupBtn" class="nav-btn"><i class="fas fa-user-plus"></i> Sign up</button>
+    </nav>
+  </header>
+
+  <div class="hero-description">
+    <h1>The Living Record of English</h1>
+    <p>A definitive portal for scholars to explore the evolution, etymology, and essence of 500,000+ terms from every corner of the Anglosphere.</p>
+  </div>
+
+  <div class="search-section">
+    <form id="searchForm">
+      <div class="search-wrapper">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" id="wordInput" placeholder="Search for a word or phrase..." autocomplete="off">
+        <button type="submit" aria-label="Search"><i class="fas fa-arrow-right"></i></button>
+      </div>
+    </form>
+  </div>
+
+  <div class="popular-searches standalone">
+    <div class="popular-label"><i class="fas fa-chart-line"></i> POPULAR INQUIRIES</div>
+    <div class="popular-list">
+      <button class="popular-word" data-word="resilient">resilient</button>
+      <button class="popular-word" data-word="incognito">incognito</button>
+      <button class="popular-word" data-word="ephemeral">ephemeral</button>
+      <button class="popular-word" data-word="serendipity">serendipity</button>
+      <button class="popular-word" data-word="petrichor">petrichor</button>
+      <button class="popular-word" data-word="mellifluous">mellifluous</button>
+      <button class="popular-word" data-word="eloquent">eloquent</button>
+    </div>
+  </div>
+
+  <div id="results">
+    <div class="info-message">
+      <i class="fas fa-book"></i> Enter a word above to explore definition, pronunciation, synonyms, and historical usage.
+    </div>
+  </div>
+</div>
+
+<!-- Modals -->
+<div id="savedModal" class="modal">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+    <h2><i class="fas fa-bookmark"></i> Your Saved Words</h2>
+    <div id="savedWordsList"></div>
+  </div>
+</div>
+
+<div id="signupModal" class="modal">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+    <h2><i class="fas fa-user-plus"></i> Sign up / Login</h2>
+    <form id="mockAuthForm">
+      <input type="text" id="username" placeholder="Enter your name" required autocomplete="off">
+      <button type="submit">Start Session</button>
+    </form>
+    <p id="currentUserDisplay"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
